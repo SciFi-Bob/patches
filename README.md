@@ -1,9 +1,9 @@
-# patches
-Patches created by the community for wine and other Linux packages
+# LUG Patches
+Patches created by the community for Wine and other Linux packages
 
 The Wine patches listed here are sourced and applied to our [LUG-Wine Runners](https://github.com/starcitizen-lug/lug-wine)
 
-# Required Compatibility Patches
+## Required Compatibility Patches
 
 **EAC Compatibility**
 - 10.2+_eac_fix
@@ -15,7 +15,7 @@ The Wine patches listed here are sourced and applied to our [LUG-Wine Runners](h
 - eac_60101_timeout
   - Avoids EAC error 60101 due to a timeout waiting for the eac_wine_pid file
 
-# Quality of Life Patches
+## Quality of Life Patches
 - cache-committed-size
   - Star Citizen checks committed size thousands of times per second and it is a problematic lookup in wine
 - silence-sc-unsupported-os
@@ -51,7 +51,7 @@ The Wine patches listed here are sourced and applied to our [LUG-Wine Runners](h
 - winewayland-fullscreen-idle-inhibit
   - Prevent idle when using game controllers and sticks
  
-# Vulkan
+## Vulkan
 
 Vulkan fails to initialize for some Nvidia users on the r.LinuxWINEOverride = 1 override. This necessitates using DX11 instead, or using VKD3D-Proton for the DX12 presentation mode
 
@@ -82,3 +82,7 @@ Lets the official Tobii Game Hub run in a Star Citizen prefix, with the game get
   - DirectShow can bind to a camera by its `@device:pnp:` device path (test included)
 - wminet_utils-GetDemultiplexedStub
   - .NET `ManagementEventWatcher` works instead of crashing the app
+
+## How to Support
+
+To donate to the volunteers who maintain LUG community resources, see the **Sponsor this Project** section in the right sidebar.
